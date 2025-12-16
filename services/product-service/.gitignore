@@ -1,0 +1,18 @@
+# Dependencias de Node.js
+node_modules/
+npm-debug.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Builds de producción
+build/
+dist/
+
+# Variables de entorno (¡Nunca subir claves privadas!)
+.env
+
+# Archivos del sistema
+.DS_Store
